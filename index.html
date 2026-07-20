@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doppo — 33 Dean Street, Soho</title>
+<meta name="description" content="Doppo is a Tuscan-accented restaurant on Dean Street, Soho — an 18th-century townhouse of four rooms, a daily-changing kitchen, and one of London's most decorated wine lists.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">Doppo</a>
+
+    <nav class="nav__links">
+      <a href="#building">The House</a>
+      <a href="#menu">Kitchen</a>
+      <a href="#wine">Cellar</a>
+      <a href="#visit">Visit</a>
+    </nav>
+
+    <a href="https://www.opentable.co.uk/r/doppo-london" target="_blank" rel="noopener" class="nav__cta">Reserve</a>
+
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="#building">The House</a>
+    <a href="#menu">Kitchen</a>
+    <a href="#wine">Cellar</a>
+    <a href="#visit">Visit</a>
+    <a href="https://www.opentable.co.uk/r/doppo-london" target="_blank" rel="noopener" class="nav__mobile-cta">Reserve a table</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__eyebrow reveal">33 Dean Street · Soho · Built 1743</div>
+  <h1 class="hero__title">
+    <span class="reveal-line"><span class="reveal-word">Doppo</span></span>
+  </h1>
+  <p class="hero__sub reveal">A Tuscan-accented house of wine and pasta,<br class="hero__br"> poured over four floors and one narrow staircase.</p>
+
+  <div class="hero__meta reveal">
+    <span>Tue–Sat, dinner &amp; lunch</span>
+    <span class="hero__dot">·</span>
+    <span>£40–100pp</span>
+    <span class="hero__dot">·</span>
+    <span>Smart &amp; elegant</span>
+  </div>
+
+  <svg class="hero__line" viewBox="0 0 2 100" preserveAspectRatio="none" aria-hidden="true">
+    <line x1="1" y1="0" x2="1" y2="100" />
+  </svg>
+</section>
+
+<!-- ============ NAME NOTE ============ -->
+<section class="note">
+  <p class="note__text reveal">
+    Doppo takes its name from the four letters of <em>Denominazione di Origine Protetta</em> —
+    Italy's mark of protected origin. Half the list is Italian. All of it is honest.
+    The chef, Giuseppe Zen, treats a daily-changing menu as a discipline, not a gimmick.
+  </p>
+</section>
+
+<!-- ============ THE BUILDING — signature scroll section ============ -->
+<section class="building" id="building">
+  <div class="building__intro">
+    <span class="eyebrow reveal">The House</span>
+    <h2 class="building__title reveal">Four rooms.<br>One staircase.<br>No lift.</h2>
+    <p class="building__copy reveal">
+      Number 33 was built in 1743 — a tall, narrow Georgian house that has watched Soho
+      change around it. Doppo occupies all of it, floor by floor, connected by a single
+      staircase that guests and plates share alike.
+    </p>
+  </div>
+
+  <div class="building__rail">
+    <svg class="building__spine" viewBox="0 0 4 1000" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="2" y1="0" x2="2" y2="1000" class="spine-track"/>
+      <line x1="2" y1="0" x2="2" y2="1000" class="spine-fill"/>
+    </svg>
+
+    <div class="floor" data-floor="04">
+      <span class="floor__num">04</span>
+      <div class="floor__body">
+        <span class="floor__label">Basement</span>
+        <h3>The Kitchen</h3>
+        <p>Where Giuseppe Zen writes the day's menu in the morning and cooks it that
+          night — pasta, risotto and a short, changing list of Tuscan-leaning dishes.</p>
+      </div>
+    </div>
+
+    <div class="floor" data-floor="03">
+      <span class="floor__num">03</span>
+      <div class="floor__body">
+        <span class="floor__label">Ground floor</span>
+        <h3>The Bar</h3>
+        <p>Six small tables and a counter built for solo diners, quick glasses, and
+          conversations that start standing up. The most Doppo way to arrive.</p>
+      </div>
+    </div>
+
+    <div class="floor" data-floor="02">
+      <span class="floor__num">02</span>
+      <div class="floor__body">
+        <span class="floor__label">First floor</span>
+        <h3>The Dining Room</h3>
+        <p>Twelve tables, candlelight, and the room most guests come back for —
+          intimate enough for a date, loose enough for old friends before the theatre.</p>
+      </div>
+    </div>
+
+    <div class="floor" data-floor="01">
+      <span class="floor__num">01</span>
+      <div class="floor__body">
+        <span class="floor__label">Second floor</span>
+        <h3>Private Dining</h3>
+        <p>A Georgian room overlooking Dean Street, seating up to twenty-five —
+          for the dinners that need a door that closes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="menu__head">
+    <span class="eyebrow reveal">The Kitchen</span>
+    <h2 class="reveal">Tonight's list<br>changes tomorrow.</h2>
+    <p class="menu__intro reveal">A short menu, rewritten daily around what's good that
+      morning. These are the dishes that keep reappearing.</p>
+  </div>
+
+  <ul class="menu__list">
+    <li class="menu__item reveal">
+      <span class="menu__name">Pici</span>
+      <span class="menu__rule"></span>
+      <span class="menu__desc">Tuscan-recipe sausage, L'Erta di Radda Chianti Classico</span>
+    </li>
+    <li class="menu__item reveal">
+      <span class="menu__name">Pappardelle</span>
+      <span class="menu__rule"></span>
+      <span class="menu__desc">Yorkshire longhorn beef ragù</span>
+    </li>
+    <li class="menu__item reveal">
+      <span class="menu__name">Tagliatelle</span>
+      <span class="menu__rule"></span>
+      <span class="menu__desc">Shropshire cinghiale &amp; white ragù</span>
+    </li>
+    <li class="menu__item reveal">
+      <span class="menu__name">Burrata</span>
+      <span class="menu__rule"></span>
+      <span class="menu__desc">Locally sourced, served simply</span>
+    </li>
+    <li class="menu__item reveal">
+      <span class="menu__name">Arancini</span>
+      <span class="menu__rule"></span>
+      <span class="menu__desc">A house constant, however the menu turns</span>
+    </li>
+    <li class="menu__item reveal">
+      <span class="menu__name">Bread</span>
+      <span class="menu__rule"></span>
+      <span class="menu__desc">St. JOHN sourdough</span>
+    </li>
+    <li class="menu__item reveal">
+      <span class="menu__name">Tiramisu</span>
+      <span class="menu__rule"></span>
+      <span class="menu__desc">The way to end it</span>
+    </li>
+  </ul>
+
+  <p class="menu__foot reveal">Allergies or dietary needs — tell the team when you book and they'll take care of it.</p>
+</section>
+
+<!-- ============ WINE ============ -->
+<section class="wine" id="wine">
+  <div class="wine__grid">
+    <div class="wine__col">
+      <span class="eyebrow reveal">The Cellar</span>
+      <h2 class="reveal">Roughly 700<br>bottles.<br>One purpose.</h2>
+      <p class="reveal">The list runs deep on Italy but doesn't stop there — built by
+        the team over years, not bought in by the case. Ask the sommelier for a
+        direction rather than a name; you'll leave with something better.</p>
+    </div>
+
+    <div class="wine__col wine__awards">
+      <div class="award reveal">
+        <span class="award__mark">01</span>
+        <p>Most Original Wine List in Europe<br><span>World's Best Wine Lists</span></p>
+      </div>
+      <div class="award reveal">
+        <span class="award__mark">02</span>
+        <p>Best Value Wine List in the World<br><span>World's Best Wine Lists</span></p>
+      </div>
+      <div class="award reveal">
+        <span class="award__mark">03</span>
+        <p>Best Italian Wine List<br><span>UK, 2025</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="visit" id="visit">
+  <div class="visit__grid">
+    <div class="visit__col reveal">
+      <span class="eyebrow">Hours</span>
+      <dl class="hours">
+        <div><dt>Tue – Thu</dt><dd>12:00–14:45 · 17:30–22:00</dd></div>
+        <div><dt>Fri – Sat</dt><dd>12:00–14:45 · 17:30–23:30</dd></div>
+        <div><dt>Sun – Mon</dt><dd>Closed</dd></div>
+      </dl>
+    </div>
+
+    <div class="visit__col reveal">
+      <span class="eyebrow">Find us</span>
+      <p class="visit__address">33 Dean Street<br>Soho, London W1D 4PW</p>
+      <p class="visit__note">Corner of Dean &amp; Bateman Street.<br>Tottenham Court Road, 4 min walk.</p>
+    </div>
+
+    <div class="visit__col reveal">
+      <span class="eyebrow">Contact</span>
+      <p><a href="tel:+442071832100">020 7183 2100</a></p>
+      <p><a href="https://instagram.com/dopposoho" target="_blank" rel="noopener">@dopposoho</a></p>
+      <p class="visit__dress">Dress code: smart &amp; elegant</p>
+    </div>
+  </div>
+
+  <a href="https://www.opentable.co.uk/r/doppo-london" target="_blank" rel="noopener" class="visit__cta reveal">
+    <span>Reserve a table</span>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <span class="footer__mark">Doppo</span>
+  <p>33 Dean Street, Soho, London W1D 4PW</p>
+  <p class="footer__fine">Doppo — <em>Denominazione di Origine Protetta</em></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
